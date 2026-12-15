@@ -11,4 +11,4 @@
 | LAN7800 USB 3.0 to Gigabit Ethernet | [Case study](LAN7800/README.md) | [Detailed project and Rev A evidence](https://github.com/CDonohoe-Designs/USB3-Gigabit-Ethernet-Adapter-Portfolio) |
 | STM32WL LoRa sensor board | [PDF](STM32WL/PCB_IoT_Embedded_Engineering_Portfolio_STM32WL.pdf) | [Overview](STM32WL/README.md) |
 
-The Nordic project folder also retains v13 as a previous version. Use v14 for the current Nordic project portfolio.
+
