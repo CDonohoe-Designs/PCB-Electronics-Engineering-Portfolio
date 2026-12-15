@@ -1,8 +1,8 @@
 # Engineering Highlights — Electronic Systems & Product Engineering
 
-[**View the current 16-page Engineering Portfolio (PDF)**](PCB_IoT_Solutions_Embedded_Engineering_Portfolio.pdf)
+[**View the 19-page December 2026 Engineering Portfolio (PDF)**](PCB_IoT_Solutions_Embedded_Engineering_Portfolio.pdf)
 
-The linked PDF currently contains 16 pages. The December 2026 19-page update has been prepared separately and still needs to replace the PDF at this path. This README describes the broader range of experience covered by the repository and forthcoming updated PDF.
+The December 2026 portfolio combines hands-on electronics engineering with technical leadership, product lifecycle responsibilities, root cause analysis, manufacturing support and contemporary hardware design.
 
 ## Commercial product engineering
 
