@@ -15,7 +15,7 @@ I am a hands-on electronic systems and product engineer with 25+ years of experi
     </td>
     <td valign="top">
       <h2>Engineering Portfolio</h2>
-      <p>The <strong>19-page December 2026 portfolio</strong> brings together FAAC production engineering and automated RF testing, AmbiSense reliability and electromechanical control, Brooklyn Technologies technical leadership, Watt Footprint pilot production and Capri Medical product engineering, alongside recent hardware design evidence.</p>
+      <p>The <strong>currently linked 16-page PDF</strong> covers commercial product engineering and hardware evidence. A revised 19-page edition covering additional technical leadership, automated test and electromechanical experience has been prepared, but has not yet been uploaded to this GitHub path.</p>
       <p><a href="Portfolio/Engineering_Highlights/PCB_IoT_Solutions_Embedded_Engineering_Portfolio.pdf"><strong>View the Engineering Portfolio (PDF)</strong></a></p>
     </td>
   </tr>
